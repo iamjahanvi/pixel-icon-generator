@@ -263,13 +263,14 @@ document.addEventListener("click", (e) => {
 // ---------- icon table: pick a cell and it expands in place, its neighbours reflow around it ----------
 // every icon, filtered by the search field in the floating bar
 const search = $("#lib-search");
-const matches = (ic, q) => !q || ic.label.toLowerCase().includes(q) || ic.slug.includes(q) || ic.category.toLowerCase().includes(q) || ic.keywords.some((k) => k.includes(q));
+const isIn = (ic, c) => ic.category === c || (ic.also || []).includes(c); // a few icons also show under a second category (e.g. the snowman under Christmas), never twice in All or search
+const matches = (ic, q) => !q || ic.label.toLowerCase().includes(q) || ic.slug.includes(q) || [ic.category, ...(ic.also || [])].some((c) => c.toLowerCase().includes(q)) || ic.keywords.some((k) => k.includes(q));
 // the short name under each icon in the table; the table lists icons A to Z by it
 const CELL_NAMES = { fish: "goldfish", bird: "robin" }; // where the slug reads differently from the icon
 const cellName = (ic) => CELL_NAMES[ic.slug] || ic.slug.replace(/-/g, " ");
 const sorted = [...lib].sort((a, b) => cellName(a).localeCompare(cellName(b)));
 let cat = "All"; // the category picked from the menu in the floating bar
-const shown = () => sorted.filter((ic) => (cat === "All" || ic.category === cat) && matches(ic, search.value.toLowerCase().trim()));
+const shown = () => sorted.filter((ic) => (cat === "All" || isIn(ic, cat)) && matches(ic, search.value.toLowerCase().trim()));
 // every icon is the same plain tile; clicking one opens the icon window, as the words on the landing page do
 function renderTable() {
   const items = shown();
@@ -331,7 +332,7 @@ const closeMenus = () => menus.forEach((m) => m(false));
 
 // category: a row of chips at the top of the library (stays pinned while the grid scrolls)
 const cats = ["All", ...new Set(lib.map((ic) => ic.category))];
-const inCat = (c) => (c === "All" ? lib : lib.filter((ic) => ic.category === c));
+const inCat = (c) => (c === "All" ? lib : lib.filter((ic) => isIn(ic, c)));
 const chips = $("#cat-chips");
 chips.innerHTML = cats.map((c) => `<button type="button" class="chip" data-cat="${esc(c)}" aria-pressed="${c === cat}"><span>${esc(c)}</span><span class="n">${inCat(c).length}</span></button>`).join("");
 chips.addEventListener("click", (e) => { const b = e.target.closest("[data-cat]"); if (b) pickCat(b.dataset.cat); });

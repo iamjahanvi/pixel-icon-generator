@@ -4,7 +4,7 @@ An agent skill that turns a single word into a **16×16 pixel icon** in the styl
 
 Ask your AI tool for "a pixel icon of a lantern" and you get `lantern.svg` in your project, ready for code or Figma.
 
-**Website:** [pixbits.iamjahanvi.com](https://pixbits.iamjahanvi.com) has a library of 150 icons to download, an editor, a way to make icons with your own API key, and the copy-and-paste prompt.
+**Website:** [pixbits.iamjahanvi.com](https://pixbits.iamjahanvi.com) has a library of 182 icons to download, an editor, a way to make icons with your own API key, and the copy-and-paste prompt.
 
 ## What you get
 

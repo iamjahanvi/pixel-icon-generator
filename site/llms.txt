@@ -1,6 +1,6 @@
 # Pixbits
 
-> 150 free, open-source 16×16 pixel icons by Jahanvi Singh (MIT licence), and an agent skill that draws new icons in the same style for any word, in Claude, Cursor, Codex and other AI tools.
+> 182 free, open-source 16×16 pixel icons by Jahanvi Singh (MIT licence), and an agent skill that draws new icons in the same style for any word, in Claude, Cursor, Codex and other AI tools.
 
 The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px black outline, flat colours, no stray pixels, one clear idea per icon. Every icon is a 16×16 grid exported as a crisp SVG (one rect per pixel) or PNG.
 
@@ -13,7 +13,7 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Claude app: upload https://pixbits.iamjahanvi.com/downloads/pixel-icons.zip under Customize → Skills
 - Source: https://github.com/iamjahanvi/pixel-icon-generator
 
-## Icons (150)
+## Icons (182)
 
 ### Food
 - Coffee mug: coffee, mug, cup, latte, espresso, cafe, hot drink, tea, caffeine, morning, beverage
@@ -27,7 +27,7 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Cheese: cheese, cheese wedge, dairy, yellow cheese, swiss cheese, holes, mouse, food, snack, cheddar
 - Cheesecake: cheesecake, cake, cake slice, dessert, strawberry, sweet, bakery, pastry, birthday, treat
 - Chocolate bar: chocolate, chocolate bar, candy, sweet, cocoa, dessert, snack, treat, sugar, food
-- Cookie: cookie, biscuit, chocolate chip, snack, sweet, baking, dessert, treat, bakery, food
+- Cookie: cookie, biscuit, chocolate chip, snack, sweet, baking, dessert, treat, bakery, food, christmas
 - Cupcake: cupcake, muffin, cake, birthday, sweet, dessert, frosting, bakery, party, treat
 - Fries: fries, french fries, chips, fast food, potato, snack, junk food, takeaway, food, side
 - Lemonade: lemonade, lemon, drink, juice, summer, glass, cold drink, refreshing, beverage, citrus
@@ -66,7 +66,7 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Sprout: sprout, seedling, plant, grow, growth, spring, seed, garden, eco, new beginning
 - Wave: wave, ocean, sea, surf, surfing, beach, water, tide, blue, summer
 - Mountain: mountain, peak, snowy mountain, hiking, snow, outdoors, landscape, climb, adventure, alps
-- Pine tree: pine, pine tree, christmas tree, fir, forest, evergreen, tree, winter, nature, woods
+- Pine tree: pine, pine tree, christmas tree, fir, forest, evergreen, tree, winter, nature, woods, christmas
 - Bamboo: bamboo, panda, forest, plant, green, zen, asia, stalk, garden, nature
 - Earth: earth, planet, globe, world, climate, international, global, environment, geography, travel
 - Acorn: acorn, oak, autumn, fall, nut, squirrel, seed, forest, nature, harvest
@@ -94,7 +94,7 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Floppy disk: floppy disk, floppy, save, disk, diskette, retro, storage, computer, backup, file
 - Hourglass: hourglass, sand timer, timer, time, wait, deadline, loading, countdown, patience, sand
 - Bell: bell, ring, notification, alert, school bell, gold bell, reminder, alarm, christmas, ding
-- Candle: candle, flame, light, birthday, cosy, cozy, candlelight, wax, relax, prayer
+- Candle: candle, flame, light, birthday, cosy, cozy, candlelight, wax, relax, prayer, christmas
 - Calendar: calendar, date, schedule, plan, month, event, agenda, deadline, appointment, day
 - Sticky note: sticky note, note, reminder, memo, to do, yellow note, office, notes, task, stationery
 - Ruler: ruler, measure, measurement, school, office, length, scale, stationery, geometry, inches
@@ -145,6 +145,40 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Squirrel: squirrel, nuts, acorn, forest, tail, animal, wildlife, autumn, rodent, woodland
 - Snake: snake, serpent, reptile, slither, python, green snake, viper, danger, animal, cobra
 
+### Christmas
+- Snowflake: snowflake, snow, winter, christmas, cold, frost, ice, flake
+- Fairy lights: fairy lights, lights, christmas lights, string lights, decoration, festive, party, holiday
+- Gingerbread man: gingerbread, gingerbread man, cookie, biscuit, christmas, baking, sweet, holiday
+- Reindeer antlers: reindeer, antlers, headband, rudolph, christmas, costume, party, holiday
+- Mitten: mitten, glove, winter, cold, knit, warm, snow, christmas
+- Candy cane: candy cane, candy, peppermint, sweet, christmas, holiday, striped, festive
+- Stocking: stocking, christmas stocking, sock, gift, santa, fireplace, christmas, holiday
+- Holly: holly, mistletoe, berries, leaves, christmas, decoration, festive, winter
+- Christmas calendar: christmas, calendar, 25 december, december, date, holiday, countdown, xmas
+- Santa hat: santa hat, santa, hat, christmas, red hat, holiday, festive, xmas
+- Sleigh: sleigh, sled, sledge, santa, snow, winter, christmas, ride
+- Hot chocolate: hot chocolate, cocoa, mug, hot drink, winter, cosy, cozy, christmas
+- Christmas sweater: sweater, jumper, christmas sweater, ugly sweater, knit, winter, clothes, festive
+- Gingerbread house: gingerbread house, house, cottage, snow, christmas, baking, winter, sweet
+- Elf: elf, santa's helper, christmas, holiday, north pole, character, festive, xmas
+- Snow globe: snow globe, snowglobe, globe, snow, christmas tree, winter, souvenir, christmas
+- Wreath: wreath, christmas wreath, door, decoration, holly, christmas, festive, holiday
+- Bow: bow, ribbon, gift, present, wrapping, christmas, decoration, festive
+- Bauble: bauble, ornament, christmas ball, decoration, christmas tree, festive, red, xmas
+- Santa: santa, santa claus, father christmas, saint nick, christmas, beard, holiday, xmas
+- Reindeer: reindeer, rudolph, deer, antlers, red nose, christmas, animal, santa
+- Christmas pudding: christmas pudding, pudding, plum pudding, dessert, cake, holly, christmas, sweet
+- Fireplace: fireplace, fire, hearth, chimney, cosy, cozy, winter, christmas
+- Nutcracker: nutcracker, toy soldier, soldier, toy, ballet, christmas, decoration, xmas
+- Christmas cracker: christmas cracker, cracker, party, bon bon, christmas, festive, celebration, xmas
+- Poinsettia: poinsettia, christmas flower, flower, red flower, plant, christmas, festive, winter
+- Toy train: toy train, train, steam engine, locomotive, toy, present, christmas, kids
+- Peppermint candy: peppermint, candy, sweet, mint, swirl, christmas, lolly, treat
+- Santa's sack: santa's sack, sack, bag, presents, gifts, santa, christmas, delivery
+- Polar bear: polar bear, bear, arctic, animal, scarf, winter, snow, christmas
+- Ice skate: ice skate, skate, skating, ice, winter, sport, boot, christmas
+- Christmas card: christmas card, card, greeting card, greetings, christmas tree, holiday, mail, xmas
+
 ### Miscellaneous
 - Heart: heart, red heart, love, like, favourite, favorite, valentine, romance, health, kindness, emotion
 - House: house, home, building, real estate, homepage, cottage, property, residence, red roof, place
@@ -152,14 +186,14 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Lightning bolt: lightning, lightning bolt, bolt, thunder, power, energy, electric, fast, flash, charge, storm
 - Map pin: map pin, location, place, marker, gps, pin, map, address, navigation, destination
 - Music note: music, music note, note, song, melody, sound, audio, tune, musical, notation
-- Star: star, gold star, favorite, favourite, rating, review, shine, sparkle, bookmark, achievement
+- Star: star, gold star, favorite, favourite, rating, review, shine, sparkle, bookmark, achievement, christmas
 - Trophy: trophy, gold trophy, cup, award, winner, champion, prize, win, victory, achievement
 - Speech bubble: speech bubble, chat, message, talk, comment, conversation, dialogue, reply, chat bubble, communication
 - Castle: castle, fort, fortress, kingdom, palace, medieval, tower, fairy tale, royal, knight
 - Sparkles: sparkles, sparkle, shine, magic, new, stars, glitter, shiny, clean, ai
 - Flag: flag, red flag, goal, finish, banner, milestone, report, checkpoint, warning, flag pole
 - Smiley: smiley, smiley face, smile, happy, face, emoji, grin, joy, positive, emotion
-- Igloo: igloo, snow, ice, home, winter, arctic, eskimo house, cold, shelter, snow house
+- Igloo: igloo, snow, ice, home, winter, arctic, eskimo house, cold, shelter, snow house, christmas
 - Hospital: hospital, health, medical, doctor, clinic, healthcare, emergency, red cross, building, medicine
 - Shop: shop, store, market, retail, storefront, shopping, boutique, small business, awning, building
 - Bridge: bridge, red bridge, suspension bridge, city, travel, landmark, river, architecture, crossing, san francisco
