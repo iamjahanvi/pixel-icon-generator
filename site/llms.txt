@@ -1,6 +1,6 @@
 # Pixbits
 
-> 182 free, open-source 16×16 pixel icons by Jahanvi Singh (MIT licence), and an agent skill that draws new icons in the same style for any word, in Claude, Cursor, Codex and other AI tools.
+> 210 free, open-source 16×16 pixel icons by Jahanvi Singh (MIT licence), and an agent skill that draws new icons in the same style for any word, in Claude, Cursor, Codex and other AI tools.
 
 The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px black outline, flat colours, no stray pixels, one clear idea per icon. Every icon is a 16×16 grid exported as a crisp SVG (one rect per pixel) or PNG.
 
@@ -13,7 +13,7 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Claude app: upload https://pixbits.iamjahanvi.com/downloads/pixel-icons.zip under Customize → Skills
 - Source: https://github.com/iamjahanvi/pixel-icon-generator
 
-## Icons (182)
+## Icons (210)
 
 ### Food
 - Coffee mug: coffee, mug, cup, latte, espresso, cafe, hot drink, tea, caffeine, morning, beverage
@@ -46,6 +46,7 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Chili pepper: chili, chilli, chili pepper, red pepper, spicy, hot, pepper, vegetable, mexican, food
 - Mango: mango, fruit, tropical, summer, yellow, orange, sweet, juicy, healthy, food
 - Popsicle: popsicle, ice lolly, ice pop, summer, dessert, pink, frozen treat, ice cream, cold, sweet
+- Tender coconut: coconut, tender coconut, coconut water, green coconut, nariyal, tropical drink, drink, refreshing, straw, summer
 
 ### Nature
 - Sunset over the sea: sunset, sunrise, sun, sea, ocean, beach, evening, horizon, dusk, nature, travel
@@ -78,6 +79,10 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Lily pad: lily pad, water lily, lotus, pond, frog, water, green, leaf, flower, nature
 - Seaweed: seaweed, kelp, ocean, sea, underwater, aquarium, algae, marine, plant, coral reef
 - Sunflower: sunflower, flower, yellow flower, yellow, summer, garden, bloom, floral, sunny, nature
+- Coral: coral, coral reef, reef, ocean, sea life, underwater, marine, seabed, polyp, aquarium
+- Seashell: seashell, sea shell, shell, scallop, beach, ocean, seaside, souvenir, summer, collect
+- Volcano: volcano, lava, eruption, magma, crater, smoke, explosion, geology, mountain, disaster
+- Clam with pearl: pearl, clam, oyster, mollusc, mother of pearl, jewel, treasure, ocean, hidden gem, precious
 
 ### Objects
 - Oil lantern: lantern, oil lantern, lamp, light, camping, diwali, festival, glow, vintage, outdoors
@@ -112,6 +117,15 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Mobile phone: mobile, phone, mobile phone, cell phone, smartphone, call, retro, text message, contact, device
 - Radio: radio, music, fm, speaker, retro, boombox, broadcast, audio, vintage, sound
 - Television: television, tv, screen, retro, watch, broadcast, show, media, vintage tv, entertainment
+- Snorkel mask: snorkel mask, snorkel, snorkeling, snorkelling, diving mask, goggles, swimming, underwater, beach, holiday
+- Kayak: kayak, kayaking, canoe, paddle, oar, rowing, small boat, water sports, adventure, lake
+- Flippers: flippers, fins, swim fins, diving fins, snorkeling, snorkelling, swimming, water sports, pool, holiday
+- Scuba tank: scuba tank, scuba, scuba diving, diving, diver, oxygen tank, air tank, oxygen, regulator, underwater
+- Flip-flops: flip flops, flipflops, slippers, sandals, chappal, thongs, footwear, shoes, beach, summer
+- Beach umbrella: beach umbrella, parasol, sunshade, shade, beach, sand, sunny, summer, holiday, resort
+- Sandcastle: sandcastle, sand castle, sand, beach, seaside, kids, play, build, summer, holiday
+- Holiday photo: holiday photo, photo, polaroid, picture, instant photo, snapshot, memories, postcard, travel, vacation
+- Lifebuoy: lifebuoy, life buoy, life ring, lifesaver, lifeguard, rescue, safety, support, help, float
 
 ### Creatures
 - Ginger cat: cat, ginger cat, orange cat, kitten, kitty, pet, animal, meow, cute, feline
@@ -144,6 +158,17 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Lobster: lobster, red lobster, sea, seafood, claws, ocean, crustacean, marine, dinner, shellfish
 - Squirrel: squirrel, nuts, acorn, forest, tail, animal, wildlife, autumn, rodent, woodland
 - Snake: snake, serpent, reptile, slither, python, green snake, viper, danger, animal, cobra
+- Clownfish: clownfish, clown fish, nemo, anemonefish, tropical fish, orange fish, reef, aquarium, ocean, marine
+- Octopus: octopus, tentacles, squid, kraken, eight legs, ocean, sea creature, marine, underwater, seafood
+- Hermit crab: hermit crab, hermit, crab shell, claws, crustacean, beach, ocean, marine, sea creature, shy
+- Manta ray: manta ray, manta, ray, stingray, devil ray, ocean, sea creature, marine, underwater, diving
+- Crocodile: crocodile, croc, alligator, gator, reptile, teeth, predator, swamp, river, wild animal
+- Pufferfish: pufferfish, puffer fish, blowfish, fugu, spiky fish, spikes, poisonous, ocean, marine, underwater
+- Reef shark: shark, reef shark, fin, jaws, predator, danger, ocean, sea creature, marine, underwater
+- Sardine: sardine, sardines, small fish, silver fish, school of fish, canned fish, seafood, ocean, marine, swim
+- Dolphin: dolphin, porpoise, jumping, playful, smart, ocean, sea animal, marine, mammal, swim
+- Macaw: macaw, scarlet macaw, parrot, red parrot, talking bird, pirate parrot, tropical bird, exotic, colourful, feathers
+- Toucan: toucan, bird, beak, tropical bird, exotic, jungle, rainforest, wildlife, feathers, colourful
 
 ### Christmas
 - Snowflake: snowflake, snow, winter, christmas, cold, frost, ice, flake
@@ -197,6 +222,8 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Hospital: hospital, health, medical, doctor, clinic, healthcare, emergency, red cross, building, medicine
 - Shop: shop, store, market, retail, storefront, shopping, boutique, small business, awning, building
 - Bridge: bridge, red bridge, suspension bridge, city, travel, landmark, river, architecture, crossing, san francisco
+- Sailboat: sailboat, sailing boat, boat, sailing, sail, yacht, wind, ocean, voyage, regatta
+- Ferry: ferry, ship, cruise, cruise ship, boat, passenger ship, transport, travel, voyage, port
 - Anchor: anchor, sea, boat, ship, sailor, harbour, harbor, nautical, marine, navy, port
 - Ace of hearts: ace of hearts, playing card, card, ace, hearts, poker, casino, card game, red ace, gambling, game
 - Chess pawn: chess, pawn, chess piece, game, strategy, board game, piece, tactics, checkmate, play
@@ -208,3 +235,4 @@ The style comes from Pixtober, Jahanvi's daily pixel-icon series: a closed 1px b
 - Medal bronze: bronze medal, medal, bronze, third place, award, prize, 3rd, sports, podium, achievement
 - Warning sign: warning, warning sign, caution, alert, danger, exclamation, attention, hazard, error, yellow triangle
 - Hot air balloon: hot air balloon, balloon, travel, sky, flight, adventure, festival, fly, journey, basket
+- Lighthouse: lighthouse, light house, beacon, coast, shore, harbour, harbor, nautical, guide, navigation
